@@ -28,3 +28,9 @@ results.csv
 .DS_Store
 Thumbs.db
 
+runs/
+.cache/
+*.csv.meta.json
+.env.*
+!.env.example
+!examples/*.csv
